@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/vicinaehq/vicinae/refs/heads/main/extra/schemas/extension.json",
+  "name": "dnf-package",
+  "title": "DNF Package",
+  "description": "A vicinae extesion for interacting dnf command (mainly provided by Fedora Linux)",
+  "categories": [],
+  "license": "MIT",
+  "author": "bloomdevelop",
+  "contributors": [],
+  "pastContributors": [],
+  "icon": "extension_icon.png",
+  "commands": [
+    {
+      "name": "search-via-dnf",
+      "title": "Search Packages",
+      "description": "Searches packages via dnf",
+      "mode": "view"
+    }
+  ],
+  "preferences": [],
+  "scripts": {
+    "build": "vici build",
+    "dev": "vici develop",
+    "format": "biome format --write src",
+    "lint": "vici lint"
+  },
+  "dependencies": {
+    "@vicinae/api": "^0.19.6"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "@biomejs/biome": "2.3.2"
+  }
+}
